@@ -1,0 +1,28 @@
+
+body {
+	background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+	min-height: 100vh;
+}
+
+.card {
+	border-radius: 1rem;
+}
+
+.card-header {
+	border-top-left-radius: 1rem !important;
+	border-top-right-radius: 1rem !important;
+}
+
+.form-label {
+	font-weight: 500;
+}
+
+.alert-info {
+	background: #e3f2fd;
+	border: 1px solid #90caf9;
+}
+
+#comparacion .badge {
+	font-size: 1.1rem;
+	padding: 0.7em 1.2em;
+}

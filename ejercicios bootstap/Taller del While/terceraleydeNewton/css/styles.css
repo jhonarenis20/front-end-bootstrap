@@ -1,0 +1,33 @@
+body {
+	background: #f8f9fa;
+}
+
+.card {
+	box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+#results .card {
+	background: #fffbe6;
+}
+
+.force-input {
+	margin-bottom: 0.5rem;
+}
+
+.pair-row {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+
+.small-muted {
+	font-size: 0.9rem;
+	color: #6c757d;
+}
+
+.result-item {
+	padding: 0.75rem 1rem;
+	border-left: 4px solid #198754;
+	background: #ffffff;
+	margin-bottom: 0.5rem;
+}

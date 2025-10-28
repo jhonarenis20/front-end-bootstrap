@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tabla del 9 (hasta 5)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0 text-center">Tabla del 9 (multiplicador hasta 5)</h5>
+                    </div>
+                    <div class="card-body">
+                        <form id="formTabla" onsubmit="return false;">
+                            <p class="small text-muted">Al pulsar el botón se mostrará la tabla del 9 hasta el 5. Se indicará cuáles resultados son pares y cuáles impares, y se mostrará un resumen.</p>
+
+                            <div class="d-grid mb-3">
+                                <button type="button" class="btn btn-success" onclick="mostrarTabla()">
+                                    Mostrar tabla del 9
+                                </button>
+                            </div>
+
+                            <div id="resultados">
+                                <!-- Línea por cada multiplicación -->
+                            </div>
+
+                            <div id="resumen" class="mt-3" style="display:none;">
+                                <!-- Resumen: pares e impares -->
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/9 mulp 5.js"></script>
+</body>
+</html>

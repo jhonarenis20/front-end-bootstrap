@@ -1,0 +1,20 @@
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background: linear-gradient(45deg, #198754, #146c43) !important;
+}
+
+.table th {
+    background-color: #f8f9fa;
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}

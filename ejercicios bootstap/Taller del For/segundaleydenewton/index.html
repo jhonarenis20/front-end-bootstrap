@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segunda Ley de Newton - Calculadora</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h3 class="text-center mb-0">Calculadora de Fuerza (F = m * a)</h3>
+                        <p class="text-center mb-0">Segunda Ley de Newton</p>
+                    </div>
+                    <div class="card-body">
+                        <form id="inicioForm" class="mb-4">
+                            <div class="mb-3">
+                                <label for="cantidadCalculos" class="form-label">¿Cuántos cálculos deseas realizar?</label>
+                                <input type="number" class="form-control" id="cantidadCalculos" min="1" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Comenzar Cálculos</button>
+                        </form>
+
+                        <div id="calculosContainer" style="display: none;">
+                            <form id="fuerzaForm">
+                                <div id="inputsContainer"></div>
+                                <button type="submit" class="btn btn-success w-100 mt-3">Calcular Fuerzas</button>
+                            </form>
+                        </div>
+
+                        <div id="resultados" class="mt-4" style="display: none;">
+                            <h4 class="text-center mb-3">Resultados:</h4>
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th>Masa (kg)</th>
+                                            <th>Aceleración (m/s²)</th>
+                                            <th>Fuerza (N)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="resultadosTabla">
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/segundaley.js"></script>
+</body>
+</html>

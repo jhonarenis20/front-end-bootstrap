@@ -1,0 +1,15 @@
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+}
+
+.result-line {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.04);
+}
+.result-line:last-child {
+    border-bottom: none;
+}
+
+.badge {
+    font-weight: 600;
+}

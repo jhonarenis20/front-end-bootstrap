@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bingo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head> 
+<body>
+    <div class="container-fluid">
+        <section class="header-section text-center mb-4">
+            <h1 class="text-white display-4 fw-bold">BINGO</h1>
+        </section>
+
+        <div class="card-container" id="cardBingo"></div>
+        
+        <div class="text-center mt-3">
+            <label for="winType" class="text-white fw-bold">Modo de victoria</label>
+            <select id="winType" class="form-select w-auto d-inline-block w-auto">
+                <option value="none" selected>Selecciona un modo</option>
+                <option value="linea">Línea (horizontal/vertical)</option>
+                <option value="diagonal">Diagonal</option>
+                <option value="x">X</option>
+                <option value="l">L</option>
+                <option value="i">I</option>
+                <option value="j">J</option>
+                <option value="o">O</option>
+                <option value="full">Bingo completo</option>
+                <option value="u">U</option>
+            </select>
+        </div>
+
+        <div class="text-center mt-4">
+            <button id="generateCard" type="button" class="btn btn-outline-info">Generar tarjeta nueva</button>
+            <button id="drawNumber" type="button" class="btn btn-outline-light">sacar numero</button>
+        </div>
+
+        <section class="number-display text-center mt-4">
+            <h2 class="text-white">Número sacado: <span id="numbers">--</span></h2>
+        </section>
+
+    </div>
+
+    <div id="bingoBall" class="hidden">B1</div>
+    <div id="bingoAnimation" class="hidden">¡BINGO!</div>
+
+    <script src="js/bingo.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>   
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>

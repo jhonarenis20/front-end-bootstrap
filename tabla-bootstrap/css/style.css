@@ -1,0 +1,120 @@
+body {
+            background: linear-gradient(135deg, #8f2f02b0, #da1414);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            padding: 20px;
+            color:rgb(245, 245, 245);
+        }
+       .text-white-display-4-fw-bold {
+            color: rgb(4, 224, 253);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .elements {
+            width: 60px;
+            height: 70px;
+            border: 2px solid #333;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.7rem;
+            position: relative;
+        }
+        .elements:hover {
+            transform: scale(1.15);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+        .elements .num {
+            font-size: 0.6rem;
+            position: absolute;
+            top: 2px;
+            left: 3px;
+            color: white;
+        }
+        .elements .Symbol {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: rgb(255, 255, 255);
+        }
+        .elements .name {
+            font-size: 0.5rem;
+            color: white;
+        }
+        .elements .mass {
+            font-size: 0.5rem;
+            position: absolute;
+            bottom: 2px;
+            color: white;
+        }
+        .table-container {
+            display: grid;
+            grid-template-columns: repeat(18, 60px);
+            gap: 2px;
+            background: rgba(145, 79, 189, 0.445);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow-x: auto;
+        }
+        .nonmetals { background: #4b0082; }
+        .noble-gas { background: #00008b; }
+        .alkaline { background: #ffa500; }
+        .alkaline-earth { background: #ff0000; }
+        .metalloids { background: #7cfc00; }
+        .halogens { background: #0000ff; }
+        .others { background: #006400; }
+        .transition { background: #00bfff; }
+        .lanthanides { background: #800080; }
+        .actinides { background: #ff69b4; }
+        .modal-body { max-height: 70vh; overflow-y: auto; }
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 15px;
+            background:rgba(145, 79, 189, 0.445);
+            border-radius: 10px;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.8rem;
+        }
+        .legend-box {
+            width: 30px;
+            height: 20px;
+            border: 1px solid #333;
+            border-radius: 3px;
+        }
+        .legend-label {
+            font-weight: bold;
+            margin-left: 5px;
+        }
+        .modal-header {
+            background: #764ba2;
+            color: white;
+        }
+        .modalTitle { font-weight: bold; }
+        
+        @media (max-width: 600px) {
+            .table-container {
+                grid-template-columns: repeat(9, 60px);
+            }
+        }
+        @media (max-width: 400px) {
+            .table-container {
+                grid-template-columns: repeat(6, 60px);
+            }
+        }
+        @media (max-width: 300px) {
+            .table-container {
+                grid-template-columns: repeat(3, 60px);
+            }  
+        }
+        

@@ -1,0 +1,71 @@
+<html>
+
+<head>
+  <title>tabla periodica</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container-fluid">
+    <section class="header-section text-center mb-4">
+      <h1 class="text-white-display-4-fw-bold">Tabla Periodica de los Elementos</h1>
+      <p class="text-white-fw-bold">Haz clic en cualquier elemento para ver mas información</p>
+    </section>
+    <section class="table-section">
+      <div class="table-container" id="periodicTable">
+    </section>
+  </div>
+
+  <section class="legend-section">
+    <div class="legend">
+      <div class="legend-item">
+        <div class="legend-box nonmetal"></div><span>No Metales</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box noble-gas"></div><span>Gases Nobles</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box alkaline"></div><span>Alcalinos</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box alkaline-earth"></div><span>Alcalinoterreos</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box transition"></div><span>Metales de transicion</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box metalloids"></div><span>Metaloides</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box halogens"></div><span>Halogenos</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box lanthanides"></div><span>Lantanidos</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box others"></div><span>Otros Metales</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-box actinides"></div><span>Actinidos</span>
+      </div>
+    </div>
+  </section>
+  <div id="periodicTable"></div>
+  <div class="modal fade" id="elementModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 id="modalTitle" class="modal-title"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div id="modalBody" class="modal-body">
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/table.js"></script>
+</body>
+
+</html>

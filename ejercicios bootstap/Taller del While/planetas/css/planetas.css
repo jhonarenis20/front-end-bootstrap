@@ -1,0 +1,16 @@
+
+body {
+	background: #f8f9fa;
+}
+
+main h1 {
+	font-weight: 600;
+}
+
+#ultimo {
+	white-space: pre-wrap;
+}
+
+#summaryArea .alert {
+	margin-top: 1rem;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fricción de un Objeto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">
+                        <h3 class="text-center mb-0">Cálculo de Fricción de un Objeto</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="friccionForm">
+                            <div class="row mb-3">
+                                <div class="col-md-4">
+                                    <label for="masa" class="form-label">Masa del objeto (kg)</label>
+                                    <input type="number" class="form-control" id="masa" min="0" step="0.01" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="coeficiente" class="form-label">Coeficiente de fricción (μ)</label>
+                                    <input type="number" class="form-control" id="coeficiente" min="0" step="0.01" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="gravedad" class="form-label">Aceleración gravitacional (g, m/s²)</label>
+                                    <input type="number" class="form-control" id="gravedad" min="0" step="0.01" required>
+                                </div>
+                            </div>
+                            <div class="text-center mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg">Calcular Fricción</button>
+                            </div>
+                            <div class="mt-4">
+                                <div class="alert alert-info" role="alert" id="resultado">
+                                    Ingrese los datos para calcular la fuerza de fricción y su clasificación.
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/Fdeunobjeto.js"></script>
+</body>
+</html>
